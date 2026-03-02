@@ -1,0 +1,21 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# Ansible
+*.retry
+
+# Docker
+node_modules/
+*.log
+
+# Kubernetes
+.minikube/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
